@@ -1,3 +1,6 @@
 .ipynb_checkpoints/Grad_Cam_Visualization-checkpoint.ipynb
 .ipynb_checkpoints/tomato_disease_detection-checkpoint.ipynb
 sam2.1_b.pt
+/segmentation/masks
+/segmentation/inspection2
+/segmentation/inspection
