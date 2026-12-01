@@ -1,0 +1,11 @@
+tomato Fusarium Wilt
+tomato spider mites
+tomato verticillium wilt
+tomato_bacterial_spot
+tomato_early_blight
+tomato_healthy_leaf
+tomato_late_blight
+tomato_leaf_curl
+tomato_leaf_miner
+tomato_leaf_mold
+tomato_septoria_leaf
