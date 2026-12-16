@@ -2,3 +2,4 @@
 .ipynb_checkpoints/tomato_disease_detection-checkpoint.ipynb
 sam2.1_b.pt
 /segmentation
+/datasets
